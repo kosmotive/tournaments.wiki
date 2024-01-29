@@ -21,7 +21,7 @@ stages:
 - id: division
   name: Division
   mode: division
-  return-matches: true
+  with-returns: true
 
 podium:
 - division.placements[:3]
