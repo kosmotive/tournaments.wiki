@@ -29,7 +29,7 @@ podium:
 
 # Preliminaries + Knockout + Match for 3rd Place
 
-Suited for **5+ participants**.
+Suited for **6+ participants**.
 
 ```yml
 stages:
