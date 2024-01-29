@@ -1,1 +1,1 @@
-Welcome to the tournaments wiki!
+See our [Definition-Examples](https://github.com/kostrykin/tournaments/wiki/Definition-Examples).
