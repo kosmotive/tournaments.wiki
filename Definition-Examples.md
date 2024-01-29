@@ -1,6 +1,4 @@
-# Definition Examples
-
-## Division
+# Division
 
 Suited for **3+ participants**.
 
@@ -14,7 +12,7 @@ podium:
 - division.placements[:3]
 ```
 
-## Division with Return Matches
+# Division with Return Matches
 
 Suited for **3+ participants**.
 
@@ -29,7 +27,7 @@ podium:
 - division.placements[:3]
 ```
 
-## Preliminaries + Knockout + Match for 3rd Place
+# Preliminaries + Knockout + Match for 3rd Place
 
 Suited for **5+ participants**.
 
