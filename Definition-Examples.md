@@ -59,3 +59,17 @@ podium:
 - main_round.placements[1]
 - playoffs.placements[0]
 ```
+
+# Double-elimination Knockout
+
+Suited for **8+ participants**.
+
+```yml
+stages:
+- id: main_round
+  mode: knockout
+  double-elimination: true
+
+podium:
+- main_round.placements[:3]
+```
